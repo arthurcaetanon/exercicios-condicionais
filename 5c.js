@@ -2,7 +2,7 @@ let mes = 2;
 let result;
 
 if (mes <= 0 || mes >= 13) {
-    resp = 'digite um mes valido'
+    result = 'digite um mes valido';
 }
 else {
     switch (mes) {
@@ -19,28 +19,22 @@ else {
             result = 'abril';
             break;
         case 5:
-            result = 'maio'
+            result = 'maio';
             break;
         case 6:
-            result = 'junho'
+            result = 'junho';
             break;
         case 7:
-            result = 'julho'
+            result = 'julho';
             break;
         case 8:
-            result = 'agosto'
+            result = 'agosto';
             break;
         case 9:
-            result = 'setembro'
+            result = 'setembro';
             break;
-        case 10
-            result = 'outubro'
+        case 10:
+            result = 'outubro';
             break;
-
-
     }
-
 }
-
-
-
